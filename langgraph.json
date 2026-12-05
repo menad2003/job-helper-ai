@@ -1,0 +1,15 @@
+
+{
+  "dependencies": [
+    "langgraph",
+    "langchain-openai",
+    "openai",
+    "langsmith",
+    "python-docx",
+    "pdfplumber"
+  ],
+  "graphs": {
+    "job_helper": "./job_helper.py:react_graph"
+  },
+  "env": ".env"
+}

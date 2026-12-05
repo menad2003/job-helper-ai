@@ -1,0 +1,16 @@
+
+langchain
+langchain-openai
+langgraph
+langgraph-cli[inmem]
+langsmith
+openai
+python-docx
+pdfplumber
+ipython
+pydantic
+typing_extensions
+fastapi
+uvicorn[standard]
+python-multipart
+python-dotenv
