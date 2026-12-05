@@ -22,8 +22,8 @@ app = FastAPI(
 app.add_middleware(
     CORSMiddleware,
     allow_origins=[
-        "http://localhost:5173",
-        "http://127.0.0.1:5173"
+        "http://127.0.0.1:5173",
+        "https://job-helper-ai.pages.dev"
     ],
     allow_credentials=True,
     allow_methods=["*"],
@@ -32,8 +32,12 @@ app.add_middleware(
 
 
 # 3. Connect to LangGraph Server
-client = get_client(url="http://127.0.0.1:2024")
+LANGGRAPH_API_URL = os.getenv(
+    "LANGGRAPH_API_URL",
+    "http://127.0.0.1:2024"
+)
 
+client = get_client(url=LANGGRAPH_API_URL)
 
 # 4. Request Model
 class ChatRequest(BaseModel):
